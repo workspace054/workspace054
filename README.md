@@ -31,7 +31,7 @@
 
 ## Tentang Saya
 
-- **Pendidikan:** Lulusan [Sistem Informasi], [UNIVERSITAS DINAMIKA BANGSA]
+- **Pendidikan:** Lulusan [Sistem-Informasi], [UNIVERSITAS-DINAMIKA-BANGSA]
 - **Tugas akhir:** [JUDUL TUGAS AKHIR], [satu kalimat tentang fungsi aplikasinya]
 - **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
