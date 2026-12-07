@@ -54,8 +54,7 @@
 
 | Proyek | Deskripsi | Tech | Link |
 |---|---|---|---|
-| **ecommerce-pupuk-pestisida
-** | untuk penjualan pupuk dan pestisida dengan pembagian akses multi-aktor, manajemen inventaris batch & kedaluwarsa, pemenuhan izin legalitas Kementerian Pertanian RI, dan transaksi pesanan aman. | Laravel, React, Supabase | [Demo](#) / [Repo](#) |
+| ecommerce-pupuk-pestisida| untuk penjualan pupuk dan pestisida dengan pembagian akses multi-aktor, manajemen inventaris batch & kedaluwarsa, pemenuhan izin legalitas Kementerian Pertanian RI, dan transaksi pesanan aman. | React, Prisma, Supabase, Node.js, TailwindCSS | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
 | **[Proyek 2]** | [Deskripsi singkat] | Express, React | [Demo](#) / [Repo](#) |
 | **[Proyek 3]** | [Deskripsi singkat] | Python | [Repo](#) |
 | **[Proyek 4]** | [Deskripsi singkat] | Python | [Repo](#) |
