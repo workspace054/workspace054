@@ -32,7 +32,7 @@
 ## Tentang Saya
 
 - **Pendidikan:** Lulusan Sistem Informasi, UNIVERSITAS DINAMIKA BANGSA
-- **Tugas akhir:** ecommerce-pupuk-pestisida, istem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
+- **Tugas akhir:** ecommerce-pupuk-pestisida, Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
 - **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
 - **Kontak:** allbertomarcellus33@GMAIL.COM
