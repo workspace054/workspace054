@@ -1,6 +1,6 @@
 <!-- ======================= BANNER ======================= -->
 <p align="center">
-  <img src="./banner.jpg" alt="Banner" width="100%" />
+  <img src="https://media1.tenor.com/m/0VUd2C5otQQAAAAC/chainsaw-chainsaw-man.gif" alt="Chainsaw Man" width="100%" />
 </p>
 
 <h1 align="center">NAMA KAMU</h1>
@@ -100,6 +100,10 @@
 </p>
 
 ---
+
+<p align="center">
+  <img src="./banner.jpg" alt="Banner" width="100%" />
+</p>
 
 <p align="center">
   <i>"Make it work, make it right, make it fast."</i>
