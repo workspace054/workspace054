@@ -57,6 +57,8 @@
 | **[Judul Tugas Akhir]** | [Masalah yang diselesaikan dan peran kamu] | Laravel, React, Supabase | [Demo](#) / [Repo](#) |
 | **[Proyek 2]** | [Deskripsi singkat] | Express, React | [Demo](#) / [Repo](#) |
 | **[Proyek 3]** | [Deskripsi singkat] | Python | [Repo](#) |
+| **[Proyek 4]** | [Deskripsi singkat] | Python | [Repo](#) |
+
 
 ---
 
