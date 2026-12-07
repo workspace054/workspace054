@@ -54,7 +54,8 @@
 
 | Proyek | Deskripsi | Tech | Link |
 |---|---|---|---|
-| **[Judul Tugas Akhir]** | [Masalah yang diselesaikan dan peran kamu] | Laravel, React, Supabase | [Demo](#) / [Repo](#) |
+| **ecommerce-pupuk-pestisida
+** | untuk penjualan pupuk dan pestisida dengan pembagian akses multi-aktor, manajemen inventaris batch & kedaluwarsa, pemenuhan izin legalitas Kementerian Pertanian RI, dan transaksi pesanan aman. | Laravel, React, Supabase | [Demo](#) / [Repo](#) |
 | **[Proyek 2]** | [Deskripsi singkat] | Express, React | [Demo](#) / [Repo](#) |
 | **[Proyek 3]** | [Deskripsi singkat] | Python | [Repo](#) |
 | **[Proyek 4]** | [Deskripsi singkat] | Python | [Repo](#) |
