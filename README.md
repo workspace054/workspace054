@@ -9,7 +9,7 @@
 <!-- ======================= TYPING ======================= -->
 <p align="center">
   <a href="https://github.com/workspace054">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=620&lines=Lulusan+%5BJURUSAN%5D+-+%5BUNIVERSITAS%5D;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=620&lines=Lulusan+%5BSISTEM+INFORMASI%5D+-+%5BUNIVERSITAS+DINAMIKA+BANGSA%5D;Membangun+aplikasi+web+full-stack;Terbuka+untuk+peluang+kerja+%26+kolaborasi" alt="Typing SVG" />
   </a>
 </p>
 
