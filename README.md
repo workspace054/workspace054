@@ -3,7 +3,7 @@
   <img src="./banner-atas.jpg" alt="Chainsaw Man" width="100%" />
 </p>
 
-<h1 align="center">NAMA KAMU</h1>
+<h1 align="center">Arif Ramadhan Syahnaya</h1>
 <p align="center"><b>Full-Stack Web Developer</b></p>
 
 <!-- ======================= TYPING ======================= -->
@@ -31,11 +31,11 @@
 
 ## Tentang Saya
 
-- **Pendidikan:** Lulusan [JURUSAN], [UNIVERSITAS]
+- **Pendidikan:** Lulusan Sistem Informasi, UNIVERSITAS DINAMIKA BANGSA
 - **Tugas akhir:** [JUDUL TUGAS AKHIR], [satu kalimat tentang fungsi aplikasinya]
-- **Sedang dipelajari:** [TOPIK, misal: REST API, testing, Docker]
+- **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
-- **Kontak:** EMAIL@GMAIL.COM
+- **Kontak:** allbertomarcellus33@GMAIL.COM
 
 ---
 
