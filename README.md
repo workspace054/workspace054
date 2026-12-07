@@ -4,7 +4,7 @@
 </p>
 
 <h1 align="center">Arif Ramadhan Syahnaya</h1>
-<p align="center"><b>Full-Stack Web Developer</b></p>
+<p align="center"><b>FullStack Web Developer</b></p>
 
 <!-- ======================= TYPING ======================= -->
 <p align="center">
@@ -31,11 +31,11 @@
 
 ## Tentang Saya
 
-- **Pendidikan:** Lulusan Sistem Informasi, UNIVERSITAS DINAMIKA BANGSA
+- **Pendidikan:** Lulusan Sistem Informasi, Universitas Dinamika Bangsa
 - **Tugas akhir:** ecommerce-pupuk-pestisida, Sistem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
-- **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API
+- **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API, Vercel
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
-- **Kontak:** allbertomarcellus33@GMAIL.COM
+- **Kontak:** allbertomarcellus33@gmailL.com
 
 ---
 
