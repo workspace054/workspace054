@@ -1,6 +1,6 @@
 <!-- ======================= BANNER ======================= -->
 <p align="center">
-  <img src="https://media1.tenor.com/m/0VUd2C5otQQAAAAC/chainsaw-chainsaw-man.gif" alt="Chainsaw Man" width="100%" />
+  <img src="./banner-atas.gif" alt="Chainsaw Man" width="100%" />
 </p>
 
 <h1 align="center">NAMA KAMU</h1>
