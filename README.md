@@ -31,8 +31,8 @@
 
 ## Tentang Saya
 
-- **Pendidikan:** Lulusan Sistem-Informasi, UNIVERSITAS-DINAMIKA-BANGSA
-- **Tugas akhir:** [JUDUL TUGAS AKHIR], [satu kalimat tentang fungsi aplikasinya]
+- **Pendidikan:** Lulusan Sistem Informasi, UNIVERSITAS DINAMIKA BANGSA
+- **Tugas akhir:** ecommerce-pupuk-pestisida, istem e-commerce terintegrasi untuk penjualan pupuk dan pestisida
 - **Sedang dipelajari:** HTML, React, Styling CSS, Node.JS, JavaScript, API
 - **Fokus:** Pengembangan web full-stack dan deployment aplikasi
 - **Kontak:** allbertomarcellus33@GMAIL.COM
@@ -54,13 +54,13 @@
 
 | Proyek | Deskripsi | Tech | Link |
 |---|---|---|---|
-| ecommerce-pupuk-pestisida| untuk penjualan pupuk dan pestisida dengan pembagian akses multi-aktor, manajemen inventaris batch & kedaluwarsa, pemenuhan izin legalitas Kementerian Pertanian RI, dan transaksi pesanan aman. | React, Prisma, Supabase, Node.js, TailwindCSS, Vercel | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
+| ecommerce-pupuk-pestisida| istem e-commerce terintegrasi untuk penjualan pupuk dan pestisida. | React, Prisma, Supabase, Node.js, TailwindCSS, Vercel | [Demo](https://ecommerce-pupuk-pestisida.vercel.app/) / [Repo](https://github.com/R4ples/ecommerce-pupuk-pestisida.git) |
 | **[Proyek 2]** | [Deskripsi singkat] | Express, React | [Demo](#) / [Repo](#) |
 | Fullstack-UNAMA-Tugas-2 | Belajar Styling CSS | HTML, CSS | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-2.git) |
 | Fullstack-UNAMA-Tugas-1 | Portofolio dasar | HTML | [Repo](https://github.com/R4ples/Fullstack-UNAMA-Tugas-1.git) |
 
 
----
+---                              
 
 ## GitHub Stats
 
